@@ -1,0 +1,658 @@
+{
+ "_que": "Arreglos de género en diálogos (genero_dialogos.py + revisión a mano de choca_revisar.txt, claude1 27-11-2026). id del textos.csv: [texto que debe estar, texto nuevo, quién y por qué]",
+ "17890": [
+  "estoy segura de que le irá bien",
+  "estoy seguro de que le irá bien",
+  "Akiyama habla de sí"
+ ],
+ "19607": [
+  "(Estoy llenísimo.)",
+  "(Estoy llenísima.)",
+  "Haruka (las 19 veces)"
+ ],
+ "19706": [
+  "no estoy dispuesto a negociar",
+  "no estoy dispuesta a negociar",
+  "Persuasive Woman"
+ ],
+ "20224": [
+  "soy un estudiante que anda ocupado",
+  "soy una estudiante que anda ocupada",
+  "Honoka"
+ ],
+ "21240": [
+  "No seas tonto.",
+  "No seas tonta.",
+  "Unflappable Woman a Superstitious Girl"
+ ],
+ "21855": [
+  "no soy bailarina.",
+  "no soy bailarín.",
+  "Akiyama"
+ ],
+ "21966": [
+  "pero yo estoy solo.",
+  "pero yo estoy sola.",
+  "Wistful Woman"
+ ],
+ "21978": [
+  "¿Estás loco?",
+  "¿Estás loca?",
+  "Snobbish Woman a Smug Woman"
+ ],
+ "22152": [
+  "Estoy cansada.",
+  "Estoy cansado.",
+  "Picky Man"
+ ],
+ "24115": [
+  "No soy ninguna experta",
+  "No soy ningún experto",
+  "Kiryu"
+ ],
+ "24220": [
+  "tampoco soy experta",
+  "tampoco soy experto",
+  "Akiyama"
+ ],
+ "26565": [
+  "no estoy hecho para vivir solo.",
+  "no estoy hecha para vivir sola.",
+  "Hinata"
+ ],
+ "27154": [
+  "Estoy bastante nervioso.",
+  "Estoy bastante nerviosa.",
+  "Shion"
+ ],
+ "27573": [
+  "estoy un poco cansado",
+  "estoy un poco cansada",
+  "Haruka (las 2)"
+ ],
+ "28253": [
+  "(Estoy lleno.)",
+  "(Estoy llena.)",
+  "Haruka (las 2)"
+ ],
+ "28267": [
+  "(Me siento muy lleno.)",
+  "(Me siento muy llena.)",
+  "Haruka (las 5)"
+ ],
+ "29585": [
+  "Estoy seguro de que será",
+  "Estoy segura de que será",
+  "Yuiko"
+ ],
+ "31636": [
+  "Estoy seguro de que esos dos",
+  "Estoy segura de que esos dos",
+  "Haruka"
+ ],
+ "32078": [
+  "todavía eres novato.",
+  "todavía eres novata.",
+  "Mahiro a Haruka (las 2)"
+ ],
+ "32083": [
+  "Pareces un poco agotado.",
+  "Pareces un poco agotada.",
+  "Mahiro a Haruka (las 2)"
+ ],
+ "32091": [
+  "Pareces cansado.",
+  "Pareces cansada.",
+  "Rino a Haruka (las 2)"
+ ],
+ "32104": [
+  "¿Estás preparado para batirte?",
+  "¿Estás preparada para batirte?",
+  "a Haruka (las 8)"
+ ],
+ "32116": [
+  "estás tan cansado.",
+  "estás tan cansada.",
+  "Nanase a Haruka (las 2)"
+ ],
+ "32134": [
+  "estás muy cansado.",
+  "estás muy cansada.",
+  "Momoko a Haruka (las 2)"
+ ],
+ "32158": [
+  "estás cansado.",
+  "estás cansada.",
+  "Shinobu a Haruka (las 2)"
+ ],
+ "32176": [
+  "no estás listo para bailar.",
+  "no estás lista para bailar.",
+  "Emily a Haruka"
+ ],
+ "33566": [
+  "Estoy solo.",
+  "Estoy sola.",
+  "Mayumi"
+ ],
+ "36531": [
+  "Estoy\nseguro de que estarían",
+  "Estoy\nsegura de que estarían",
+  "Akari"
+ ],
+ "10369": [
+  "¿Estás seguro?",
+  "¿De verdad?",
+  "13 sitios con hombres y mujeres: forma que vale para todos"
+ ],
+ "37372": [
+  "Para ser honesto,",
+  "Para ser honesta,",
+  "Yamaura"
+ ],
+ "39437": [
+  "Para ser honesto,",
+  "Para ser honesta,",
+  "Lady"
+ ],
+ "41237": [
+  "de eso estoy seguro!",
+  "de eso estoy segura!",
+  "Lady in a Hurry"
+ ],
+ "41849": [
+  "estás interesado?",
+  "estás interesada?",
+  "Kiryu a Gruff Lady"
+ ],
+ "44267": [
+  "pero estoy seguro\nde que",
+  "pero estoy segura\nde que",
+  "Haruka (las 6)"
+ ],
+ "46518": [
+  "No me siento tan vivo",
+  "No me siento tan viva",
+  "Kaguya"
+ ],
+ "46762": [
+  "estás acostumbrado a quedarte encerrado.",
+  "estás acostumbrada a quedarte encerrada.",
+  "Saejima a Kaguya"
+ ],
+ "47004": [
+  "No seas ridículo.",
+  "No seas ridícula.",
+  "Kiryu a Hinata"
+ ],
+ "48374": [
+  "estoy saciado!",
+  "estoy saciada!",
+  "Riku (las 3)"
+ ],
+ "50819": [
+  "Pareces más encerrado que un prisionero.",
+  "Pareces más encerrada que un prisionero.",
+  "Saejima a Kaguya"
+ ],
+ "50854": [
+  "He estado muy atento",
+  "He estado muy atenta",
+  "Kaguya"
+ ],
+ "50877": [
+  "pareces muy tranquilo.",
+  "pareces muy tranquila.",
+  "Saejima a Kaguya"
+ ],
+ "50910": [
+  "No eres tan relajado, solo despistado.",
+  "No eres tan relajada, solo despistada.",
+  "Saejima a Kaguya"
+ ],
+ "51052": [
+  "estoy seguro de que has hecho",
+  "estoy segura de que has hecho",
+  "Kaguya"
+ ],
+ "51456": [
+  "tú siempre eres sincero.",
+  "tú siempre eres sincera.",
+  "Saejima a Kaguya"
+ ],
+ "51620": [
+  "acurrucado sobre tu futón",
+  "acurrucada sobre tu futón",
+  "Saejima a Kaguya (las 2)"
+ ],
+ "52052": [
+  "estaré listo!",
+  "estaré lista!",
+  "Riku"
+ ],
+ "52188": [
+  "¿Estás estresado?",
+  "¿Estás estresada?",
+  "Kiryu a Riku"
+ ],
+ "52331": [
+  "Solo eres humano.",
+  "Solo eres humana.",
+  "Kiryu a Riku"
+ ],
+ "52394": [
+  "¿Estás seguro?",
+  "¿Estás segura?",
+  "Kiryu a Riku"
+ ],
+ "52813": [
+  "no seas grosero con eso.",
+  "no seas grosera con eso.",
+  "Kiryu a Riku"
+ ],
+ "53286": [
+  "Eres tan indeciso.",
+  "Eres tan indecisa.",
+  "Akiyama a Honoka"
+ ],
+ "53336": [
+  "Eres muy persuasivo.",
+  "Eres muy persuasiva.",
+  "Akiyama a Honoka"
+ ],
+ "53458": [
+  "¿Estás borracho o algo así?",
+  "¿Estás borracha o algo así?",
+  "Akiyama a Honoka"
+ ],
+ "53459": [
+  "no estoy borracho!",
+  "no estoy borracha!",
+  "Honoka"
+ ],
+ "53931": [
+  "cuando estés más tranquilo",
+  "cuando estés más tranquila",
+  "Akiyama a Honoka"
+ ],
+ "2464": [
+  "¿Estás seguro de eso?",
+  "¿Lo tienes claro?",
+  "3 sitios (escenas y diálogos) con hombres y mujeres: forma que vale para todos"
+ ],
+ "54737": [
+  "Si estás decidido a dejar",
+  "Si estás decidida a dejar",
+  "Shinada a Shion"
+ ],
+ "55332": [
+  "Eres muy intenso con esto.",
+  "Eres muy intensa con esto.",
+  "Shinada a Shion"
+ ],
+ "55814": [
+  "Eres muy raro.",
+  "Eres muy rara.",
+  "Shinada a Shion"
+ ],
+ "56310": [
+  "No seas perezoso.",
+  "No seas perezosa.",
+  "Kiryu a Hinata"
+ ],
+ "57014": [
+  "Eres complicado.",
+  "Eres complicada.",
+  "Kiryu a Hinata"
+ ],
+ "57311": [
+  "si me quedo dormido.",
+  "si me quedo dormida.",
+  "Hinata"
+ ],
+ "57778": [
+  "no estoy seguro.",
+  "no estoy segura.",
+  "Kaguya"
+ ],
+ "58784": [
+  "no estoy muy seguro.",
+  "no estoy muy segura.",
+  "Haruka"
+ ],
+ "59220": [
+  "Para ser honesto,",
+  "Para ser honesta,",
+  "Haruka"
+ ],
+ "60248": [
+  "para ser honesto,",
+  "para ser honesta,",
+  "Haruka"
+ ],
+ "16311": [
+  "Eres nuestra mejor conductora",
+  "Eres nuestro mejor conductor",
+  "Nakajima a Wada (hombre: «Take Wada-san to his house»)"
+ ],
+ "21877": [
+  "¿estás seguro de que vas a estar bien?",
+  "¿estás segura de que vas a estar bien?",
+  "Akiyama a la anciana que lo reta a bailar"
+ ],
+ "22108": [
+  "¿ya estás listo para ir a ver a tus padres?",
+  "¿ya estás lista para ir a ver a tus padres?",
+  "Naive Man a Worldly Woman"
+ ],
+ "26780": [
+  "eres más listo de lo que pensaba. Quizá eso te hace bastante valioso.",
+  "eres más lista de lo que pensaba. Quizá eso te hace bastante valiosa.",
+  "Saejima a Kaguya"
+ ],
+ "27638": [
+  "Si no estás seguro, no lo compres.",
+  "Si no estás segura, no lo compres.",
+  "protagonista a Riku"
+ ],
+ "27936": [
+  "eres demasiado descuidado.",
+  "eres demasiado descuidada.",
+  "Saejima a Kaguya"
+ ],
+ "31621": [
+  "¿estás listo para continuar?",
+  "¿estás lista para continuar?",
+  "Yara a Haruka"
+ ],
+ "31657": [
+  "¿Estás seguro?",
+  "¿Estás segura?",
+  "Yara a Haruka (las 2)"
+ ],
+ "36741": [
+  "¿por qué estás nerviosa?",
+  "¿por qué estás nervioso?",
+  "Haruka a Horie («ya me estoy poniendo nervioso»)"
+ ],
+ "37396": [
+  "¿estás seguro de que la muerte",
+  "¿estás segura de que la muerte",
+  "Nakai a Haruka"
+ ],
+ "37398": [
+  "¿Estás seguro de que nadie la mató",
+  "¿Estás segura de que nadie la mató",
+  "Nakai a Haruka"
+ ],
+ "37817": [
+  "¿Te quedaste mudo o algo así?",
+  "¿Te quedaste muda o algo así?",
+  "Azusa a Haruka"
+ ],
+ "42625": [
+  "¿Estás loca?",
+  "¿Estás loco?",
+  "Yukina a su amante (el gerente)"
+ ],
+ "46273": [
+  "¿Estás listo? Entonces",
+  "¿Están listos? Entonces",
+  "el presentador al público (las 2)"
+ ],
+ "46434": [
+  "¿Ya casi estás listo para salir?",
+  "¿Ya casi estás lista para salir?",
+  "Akiyama a Honoka"
+ ],
+ "49776": [
+  "Eres bastante listo.",
+  "Eres bastante lista.",
+  "protagonista a Kaguya"
+ ],
+ "49798": [
+  "¿Estás listo para ir?",
+  "¿Nos vamos?",
+  "Kiryu; no se sabe con certeza a quién: forma que vale para todos"
+ ],
+ "59656": [
+  "ahora estás todo sudado...",
+  "ahora estás toda sudada...",
+  "el director a Haruka (las 5)"
+ ],
+ "16273": [
+  "¿Estás seguro? ¿No es para la empresa?",
+  "¿Estás segura? ¿No es para la empresa?",
+  "Kiryu a Hirakawa (mujer: retrato del móvil y «I'll go ask her»; japonés «かしら») (las 2)"
+ ],
+ "19841": [
+  "No soy tan ingenuo como",
+  "No soy tan ingenua como",
+  "Hirakawa (las 2)"
+ ],
+ "42286": [
+  "No estoy seguro de que sea una buena idea...",
+  "No estoy segura de que sea una buena idea...",
+  "Hirakawa"
+ ],
+ "32731": [
+  "Estuve pegada a la TV",
+  "Estuve pegado a la TV",
+  "Momiyama (hombre: japonés «僕»; Yoko: «él y yo somos muy cercanos»)"
+ ],
+ "32739": [
+  "soy conocida en todo el mundo",
+  "soy conocido en todo el mundo",
+  "Momiyama"
+ ],
+ "30332": [
+  "¿No estás un poco viejo para",
+  "¿No estás un poco vieja para",
+  "una colegiala a otra (japonés: «派手な女子高生», «アタシ»)"
+ ],
+ "41669": [
+  "estás dispuesto a verme otra vez?",
+  "estás dispuesta a verme otra vez?",
+  "Yamada-kun a Sato-san (mujer: japonés «てよ», «わ»)"
+ ],
+ "41691": [
+  "No estoy seguro de poder respetarte",
+  "No estoy segura de poder respetarte",
+  "Sato-san"
+ ],
+ "44996": [
+  "estoy lleno como un pavo.",
+  "estoy llena como un pavo.",
+  "Ishimori (mujer: «Her name is Ai Ishimori-chan»; japonés «あたし»)"
+ ],
+ "48021": [
+  "No estoy seguro. Por alguna razón",
+  "No estoy segura. Por alguna razón",
+  "Nanami (mujer: japonés «わね»; «eres bastante linda»)"
+ ],
+ "58618": [
+  "yo era una enorme fan",
+  "yo era un enorme fan",
+  "Karube (hombre: japonés «俺»)"
+ ],
+ "13625": [
+  "¿de acuerdo? Te vimos en TV",
+  "¿de acuerdo? ¡Te vimos en TV",
+  "correo de Ayako: el «¡» iba en el renglón de abajo, a mitad de la frase"
+ ],
+ "13626": [
+  "¡el otro día! Todas en el",
+  "el otro día! Todos en el",
+  "correo de Ayako: «Todas en el Morning Glory» -> «Todos» (en el orfanato también hay chicos: Taichi, Koji, Shiro)"
+ ],
+ "37108": [
+  "Jefa, ¿puedes hablar?",
+  "Jefe, ¿puedes hablar?",
+  "Hana a Akiyama (en otra charla ya le dice «Jefe»; japonés 社長)"
+ ],
+ "37114": [
+  "Jefa, ¿qué te tramas esta vez?",
+  "Jefe, ¿qué te tramas esta vez?",
+  "Hana a Akiyama"
+ ],
+ "37117": [
+  "arréglalo tú misma!",
+  "arréglalo tú mismo!",
+  "Hana a Akiyama"
+ ],
+ "38018": [
+  "Míralo tú mismo.",
+  "Míralo tú misma.",
+  "Akiyama a Haruka"
+ ],
+ "39301": [
+  "¿Qué, tú misma?",
+  "¿Qué, tú mismo?",
+  "Saejima a un hombre"
+ ],
+ "44031": [
+  "Eso estuvo genial, vieja!",
+  "Eso estuvo genial, viejo!",
+  "Hide a Akiyama («yo» del inglés es una muletilla; «vieja» para un hombre estaba mal)"
+ ],
+ "44034": [
+  "Yo tenía razón sobre ti,\nvieja.",
+  "Yo tenía razón sobre ti,\nviejo.",
+  "Hide a Akiyama"
+ ],
+ "44049": [
+  "Yo soy Hide, vieja!",
+  "Yo soy Hide, viejo!",
+  "Hide a Akiyama"
+ ],
+ "44055": [
+  "No te hagas el tonto, vieja!",
+  "No te hagas el tonto, viejo!",
+  "Hide a Akiyama"
+ ],
+ "44057": [
+  "sin planear retarme,\n¡vieja!",
+  "sin planear retarme,\n¡viejo!",
+  "Hide a Akiyama"
+ ],
+ "44062": [
+  "como si nada, vieja!",
+  "como si nada, viejo!",
+  "Hide a Akiyama"
+ ],
+ "44068": [
+  "¿Quieres vivir con eso, vieja?",
+  "¿Quieres vivir con eso, viejo?",
+  "Hide a Akiyama"
+ ],
+ "51609": [
+  "¿Alguna vez has hecho algo tú mismo?",
+  "¿Alguna vez has hecho algo tú misma?",
+  "Saejima a Kaguya"
+ ],
+ "52508": [
+  "tú mismo lo dijiste",
+  "tú misma lo dijiste",
+  "Kiryu a Riku"
+ ],
+ "55377": [
+  "¿Por qué no trabajas ahí tú mismo?",
+  "¿Por qué no trabajas ahí tú misma?",
+  "Shinada a Shion"
+ ],
+ "55479": [
+  "para enfrentarte a ti mismo.",
+  "para enfrentarte a ti misma.",
+  "Shinada a Shion"
+ ],
+ "17239": [
+  "sus dardos, señor?",
+  "sus dardos?",
+  "el dependiente de los dardos: la misma frase sale con varios protagonistas (también Haruka): sin género (las 5)"
+ ],
+ "17291": [
+  "Señor, parece que aún no tienes",
+  "Parece que aún no tienes",
+  "el dependiente de los dardos, también a Haruka: sin género (las 5)"
+ ],
+ "26616": [
+  "No te he visto mucho por aquí, amigo.",
+  "No te he visto mucho por aquí.",
+  "dueño del shogi: también le habla a Haruka: sin género"
+ ],
+ "32205": [
+  "Muy bien, señor. Uno de nuestros",
+  "Muy bien. Uno de nuestros",
+  "empleado del billar: también le habla a Haruka: sin género (las 9)"
+ ],
+ "21677": [
+  "Estoy hambriento de verdad",
+  "Estoy hambrienta de verdad",
+  "Mi-chan es mujer («a cutie like her»; Grok). Confírmala en el glosario"
+ ],
+ "32121": [
+  "Para ser honesto, estoy un poco decepcionado.",
+  "Para ser honesta, estoy un poco decepcionada.",
+  "Tomoka es mujer (rival de baile de Haruka: «other girls», yimbocarimbo; Grok). Confírmala en el glosario"
+ ],
+ "44942": [
+  "No estoy seguro de que me apetezca",
+  "No estoy segura de que me apetezca",
+  "Kondo es mujer («that cute girl Kondo-san», King of the Mixer). Confírmala en el glosario"
+ ],
+ "25632": [
+  "para nosotros mismos",
+  "para nosotras mismas",
+  "Sara habla por las extranjeras rescatadas (todas mujeres: «poor foreign women»). DECIDE TÚ"
+ ],
+ "44417": [
+  "Y yo soy la presidenta de Watami",
+  "Y yo soy el presidente de Watami",
+  "Watami President = el señor Sawamura (HOMBRE: modelo c_em_sc13_watami, japonés 君だろ/ないぞ; comparte apellido con Haruka Sawamura y se tradujo como mujer)"
+ ],
+ "44419": [
+  "estoy emocionada de conocerte",
+  "estoy emocionado de conocerte",
+  "Watami President = el señor Sawamura (HOMBRE: modelo c_em_sc13_watami, japonés 君だろ/ないぞ; comparte apellido con Haruka Sawamura y se tradujo como mujer)"
+ ],
+ "44425": [
+  "para ser una buena\npresidenta",
+  "para ser un buen\npresidente",
+  "Watami President = el señor Sawamura (HOMBRE: modelo c_em_sc13_watami, japonés 君だろ/ないぞ; comparte apellido con Haruka Sawamura y se tradujo como mujer)"
+ ],
+ "44513": [
+  "No eres la única presidenta de empresa",
+  "No eres el único presidente de empresa",
+  "Watami President = el señor Sawamura (HOMBRE: modelo c_em_sc13_watami, japonés 君だろ/ないぞ; comparte apellido con Haruka Sawamura y se tradujo como mujer)"
+ ],
+ "35884": [
+  "Lo mismo les pasa a todos los que trabajan en este rubro.",
+  "Ay, querida... a todos los que trabajan en este rubro les pasa\nlo mismo.",
+  "Christina: cuerpo de hombre que habla AFEMINADO (japonés あたし/なのよ en esta frase); el usuario eligió «gramática + toque» (28-11); le habla a Haruka/Yamaura (mujeres)"
+ ],
+ "35887": [
+  "Lo más cruel es que solo tú puedes decidir si cerrar o no ese capítulo\nde tu vida.",
+  "Lo más cruel, querida, es que solo tú puedes decidir si cerrar o no\nese capítulo de tu vida.",
+  "Christina: cuerpo de hombre que habla AFEMINADO (japonés あたし/なのよ en esta frase); el usuario eligió «gramática + toque» (28-11); le habla a Haruka/Yamaura (mujeres)"
+ ],
+ "36657": [
+  "Mañana empezaremos tus clases de verdad. Voy a preparar\nun programa para ti.",
+  "Mañana empezaremos tus clases de verdad, querida. Yo misma voy a\npreparar un programa para ti.",
+  "Christina: cuerpo de hombre que habla AFEMINADO (japonés あたし/なのよ en esta frase); el usuario eligió «gramática + toque» (28-11); le habla a Haruka/Yamaura (mujeres)"
+ ],
+ "37267": [
+  "Te estás olvidando de mí.",
+  "¿Y yo qué, querida? Te estás olvidando de mí.",
+  "Christina: cuerpo de hombre que habla AFEMINADO (japonés あたし/なのよ en esta frase); el usuario eligió «gramática + toque» (28-11); le habla a Haruka/Yamaura (mujeres)"
+ ],
+ "37269": [
+  "Te ayudaré a organizarlo.",
+  "Déjamelo a mí, querida. Yo te ayudo a organizarlo.",
+  "Christina: cuerpo de hombre que habla AFEMINADO (japonés あたし/なのよ en esta frase); el usuario eligió «gramática + toque» (28-11); le habla a Haruka/Yamaura (mujeres)"
+ ],
+ "37140": [
+  "No estoy seguro de que fuera realmente eso lo que dijo.",
+  "No estoy segura de que fuera realmente eso lo que dijo.",
+  "Christina habla de sí mismo en FEMENINO (hombre que habla afeminado; el usuario, 28-11)"
+ ]
+}

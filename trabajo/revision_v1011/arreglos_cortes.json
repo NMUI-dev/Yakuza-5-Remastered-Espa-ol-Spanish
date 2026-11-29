@@ -1,0 +1,83 @@
+{
+ "_que": "ANCHO en cinemáticas (cortes_subtitulos.py, 27-11-2026): renglones más anchos que 702 px de la letra del juego (lo más ancho visto entero en la grabación del usuario: A1020, 1364 de 1920 px) se parten en dos renglones, sin cambiar el texto (salvo reordenar A1130 y C3445). [antes, ahora, por qué]",
+ "1127": [
+  "¡Lástima que hayas perdido la oportunidad de salir en libertad condicional!",
+  "\"¡Lástima que hayas perdido la oportunidad\nde salir en libertad condicional!\"",
+  "renglón de más de 702 px partido/reequilibrado (auth_subtitle/B2120.csv:17)"
+ ],
+ "1715": [
+  "Hasta que, finalmente, se agotaron hasta los contactos más pequeños.",
+  "\"Hasta que, finalmente, se agotaron\nhasta los contactos más pequeños.\"",
+  "renglón de más de 702 px partido/reequilibrado (auth_subtitle/C3185.csv:56)"
+ ],
+ "2095": [
+  "\"Una de las principales compañías discográficas de Japón le ha prometido\nal afortunado ganador de esta feroz batalla...\"",
+  "\"Una de las principales compañías discográficas de Japón\nle ha prometido a la afortunada ganadora de esta feroz batalla...\"",
+  "renglón de más de 702 px partido/reequilibrado (auth_subtitle/C3500.csv:26) | 29-11: en FEMENINO (Princess League: la 2220 del mismo concurso dice «La ganadora»; la 68472 ya estaba en femenino)"
+ ],
+ "68472": [
+  "Una de las principales discográficas de Japón ha prometido\na la afortunada ganadora de esta feroz batalla...",
+  "Una de las principales compañías discográficas de Japón\nle ha prometido a la afortunada ganadora de esta feroz batalla...",
+  "renglón de más de 702 px partido/reequilibrado (C3500.csv) | 29-11: en FEMENINO (Princess League: la 2220 del mismo concurso dice «La ganadora»; la 68472 ya estaba en femenino)"
+ ],
+ "2220": [
+  "La ganadora de la segunda ronda, con una bonificación para la ronda final, es...",
+  "\"La ganadora de la segunda ronda, con una bonificación\npara la ronda final, es...\"",
+  "renglón de más de 702 px partido/reequilibrado (auth_subtitle/C3560.csv:0)"
+ ],
+ "2243": [
+  "Cada uno de los dos nos ofreció un espectáculo realmente impecable.",
+  "\"Cada uno de los dos nos ofreció\nun espectáculo realmente impecable.\"",
+  "renglón de más de 702 px partido/reequilibrado (auth_subtitle/C3580.csv:3)"
+ ],
+ "2278": [
+  "\"No importa qué tan cerca o lejos estén,\nsus sentimientos siempre pueden llegar a las personas que ustedes aman.\"",
+  "\"No importa qué tan cerca o lejos estén, sus sentimientos\nsiempre pueden llegar a las personas que ustedes aman.\"",
+  "renglón de más de 702 px partido/reequilibrado (auth_subtitle/C3585.csv:28)"
+ ],
+ "68559": [
+  "No importa qué tan cerca o lejos estén,\nsus sentimientos siempre pueden llegar a quienes aman.",
+  "No importa qué tan cerca o lejos estén, sus sentimientos\nsiempre pueden llegar a las personas que ustedes aman.",
+  "renglón de más de 702 px partido/reequilibrado (C3585.csv)"
+ ],
+ "2434": [
+  "¡Carajo, hasta mi hija recibe más dinero por sus regalos de Año Nuevo!",
+  "\"¡Carajo, hasta mi hija recibe más dinero\npor sus regalos de Año Nuevo!\"",
+  "renglón de más de 702 px partido/reequilibrado (auth_subtitle/D4080.csv:22)"
+ ],
+ "2494": [
+  "Me acusaron de amañar partidos y la acusación se me quedó pegada.",
+  "\"Me acusaron de amañar partidos\ny la acusación se me quedó pegada.\"",
+  "renglón de más de 702 px partido/reequilibrado (auth_subtitle/D4180.csv:44)"
+ ],
+ "3193": [
+  "¡Hombre, la expectativa en torno a este concierto está por las nubes!",
+  "\"¡Hombre, la expectativa en torno\na este concierto está por las nubes!\"",
+  "renglón de más de 702 px partido/reequilibrado (auth_subtitle/E5310.csv:0)"
+ ],
+ "3281": [
+  "Tengo otra oportunidad real de enfrentarme a mi hermano juramentado.",
+  "\"Tengo otra oportunidad real\nde enfrentarme a mi hermano juramentado.\"",
+  "renglón de más de 702 px partido/reequilibrado (auth_subtitle/E5355.csv:6)"
+ ],
+ "3567": [
+  "podría ayudar a que el Orfanato Morning Glory siguiera funcionando.",
+  "\"podría ayudar a que el Orfanato\nMorning Glory siguiera funcionando.\"",
+  "renglón de más de 702 px partido/reequilibrado (auth_subtitle/E5471.csv:26)"
+ ],
+ "67565": [
+  "El presidente se reunió con el Patriarca Madarame\nde la Familia Yamagasa en Nagasugai para conversaciones de alianza.",
+  "El presidente se reunió en Nagasugai con el Patriarca Madarame\nde la Familia Yamagasa para conversaciones de alianza.",
+  "renglón de más de 702 px partido/reequilibrado (A1130.csv)"
+ ],
+ "180": [
+  "\"El presidente se reunió con el patriarca Madarame de la\nFamilia Yamagasa en Nagasugai para negociar una alianza.\"",
+  "\"El presidente se reunió en Nagasugai con el Patriarca Madarame\nde la Familia Yamagasa para conversaciones de alianza.\"",
+  "renglón de más de 702 px partido/reequilibrado (auth_subtitle/A1130.csv:12)"
+ ],
+ "68431": [
+  "Así que lo siento, pero no hay\nni la más mínima posibilidad de que deje que te interpongas en el camino de Haruka-chan.",
+  "Así que lo siento, pero no hay ni la más mínima posibilidad\nde que deje que te interpongas en el camino de Haruka-chan.",
+  "renglón de más de 702 px partido/reequilibrado (C3445.csv)"
+ ]
+}

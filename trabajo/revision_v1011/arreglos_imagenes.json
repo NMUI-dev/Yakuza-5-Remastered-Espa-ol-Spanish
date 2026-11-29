@@ -1,0 +1,13 @@
+{
+ "_que": "Imágenes (27-11-2026, claude1). [antes, ahora, qué]",
+ "auth_telop/ifc_jimaku_watase_en.dds": [
+  "MASARU WATASE / CAPTAIN OF THE OMI ALLIANCE, / PATRIARCH OF THE WATASE FAMILY",
+  "MASARU WATASE / CAPITÁN DE LA ALIANZA OMI, / PATRIARCA DE LA FAMILIA WATASE",
+  "presentación de Watase (imagen encima de la escena): estaba en inglés; herramientas/jimaku_es.py, letra Knewave; APLICADO en entrega_en_curso/archivos/data/auth_telop/auth_telop_en.par (copia de antes en trabajo/genero_cine_2711/antes)"
+ ],
+ "bootpar/boot_en/ifc_jimaku_watase_en.dds": [
+  "MASARU WATASE / CAPTAIN OF THE OMI ALLIANCE, / PATRIARCH OF THE WATASE FAMILY",
+  "MASARU WATASE / CAPITÁN DE LA ALIANZA OMI, / PATRIARCA DE LA FAMILIA WATASE",
+  "la MISMA presentación también va en boot_en.par (no se sabe cuál de las dos copias usa el juego: se cambian las dos); APLICADO en entrega_en_curso"
+ ]
+}

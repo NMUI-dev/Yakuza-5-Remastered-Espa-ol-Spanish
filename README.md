@@ -13,7 +13,7 @@
 The rest of this page is the source code, for people who want to rebuild or check the mod.
 
 Source code and translation data for the fan-made Spanish (Latin American neutral) translation of
-*Yakuza 5 Remastered* (Steam, PC). Release v1.0.10.
+*Yakuza 5 Remastered* (Steam, PC). Release v1.0.11.
 
 **This repository contains no game files.** Everything here is our own scripts, the translated text and the
 specifications used to redraw in-image text. To build the mod you need your own copy of the game from Steam.
@@ -168,6 +168,16 @@ python herramientas/aplicar_v103.py      # applies the chosen ones to the lots (
 The game files since v1.0.3 are built with the [translation tools](https://github.com/NMUI-dev/Yakuza-5-Herramientas-de-traduccion) themselves (
 `herramienta_traduccion.py extraer` + `aplicar --a-archivos`) from the original English files; then
 `comparar_original.py <data>` (0 failures in 35 files). Heat, DEALER and HOME RUN stay as the user decided.
+
+### 13. v1.0.11: gender by who really speaks
+
+Reports from Facebook and Steam. Each line of a .msg stores who says it (function type 2 / sub 7, bytes 8-9 = index
+in the name table), so every Spanish word that changes with gender ("estoy seguro/segura") was checked against the
+speaker or listener (3D model of the scene, F_/M_ line animation, Japanese, the user's glossary with photos).
+219 fixes: 13 in cutscenes, 131 in conversations, 5 speaker names per scene, 16 cutscene subtitles split in two lines,
+2 images (Watase), 52 lines made gender-neutral for characters the game never sexes (user rule), plus the one
+subtitle the game cut at 128 bytes. Data and notes: trabajo/revision_v1011; tools: herramientas/genero_dialogos.py,
+aplicar_arreglos_csv.py, neutras_pendientes.py, comprobar_v111.py.
 
 ### 12. v1.0.10: menus checked in game
 

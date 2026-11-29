@@ -1,0 +1,253 @@
+{
+ "_que": "Frases en NEUTRO para personajes sin sexo confirmado (pedido del usuario 29-11-2026). id del textos.csv: [trozo actual, trozo nuevo, por qué]",
+ "_dejadas": {
+  "16615": "quien escucha es Saejima (hombre): responde en la línea siguiente; «New Skill: Deadeye» es un mensaje del sistema",
+  "22263": "«estén todos» va con «los policías», no con quien escucha",
+  "24448": "Saejima se lo dice a Shinada («Oye, Shinada»), y Shinada contesta: hombre",
+  "24627": "Komaki habla al protagonista que entrena (hombre); «Breakthrough Training» es un mensaje del sistema; su saludo 24625 ya dice «bienvenido» / «¿Listo...?»",
+  "25724": "«Suzuki-san» es Kiryu (Higashino lo llama «Kiryu-san» justo después)",
+  "27153": "Honoka se lo dice a Akiyama («Akiyama-san»)",
+  "29296": "el «tú» es genérico: habla del cliente del club (el propio protagonista, hombre)",
+  "31030": "Airi es mujer: 31028 en inglés «poor Airi for her autograph»",
+  "40515": "Ken-kun se lo dice a Kiryu (Mi-tan sigue con 40516 «You really ought to grow up, mister»)",
+  "41125": "el pasajero borracho es hombre: 41143 «every guy with a daughter goes through the same thing» y «mi única hija»",
+  "41145": "el pasajero borracho es hombre: 41143 «every guy with a daughter goes through the same thing»",
+  "41155": "el pasajero borracho es hombre: 41143 «every guy with a daughter goes through the same thing»",
+  "42576": "el entrenador es el padre de Yukina: 42581 «Daddy! I brought reinforcements!»",
+  "42580": "el entrenador es el padre de Yukina: 42581 «Daddy! I brought reinforcements!»",
+  "42584": "el entrenador es el padre de Yukina: 42581 «Daddy!»; además, él mismo habla luego de los salones de masajes",
+  "43181": "el estudiante es chico: Furugaki le dice en 43182 «like a good little boy»",
+  "43331": "Akiyo es mujer: Kyuma la llama «Sis...» (43330)",
+  "45688": "Saegusa se lo dice a Haruka (45689 «Miss Sawamura»), no a Fujimoto",
+  "46101": "Maya es mujer: 46100 «Welcome to the show» (Bienvenida) y 46102 «I am the princess»",
+  "47799": "«Tatsuo» es Tatsuo Shinada (hombre), que habla antes y después",
+  "47953": "quien contesta es Kiryu («No te preocupes por mí»); Yuta también es niño",
+  "49915": "quien habla es el falso noble y quien escucha es Shinada (hombre), que contesta",
+  "59350": "Nomu-san se lo pregunta a Haruka, que contesta «No, nada de eso»"
+ },
+ "17517": [
+  "eran yakuza, estoy seguro.",
+  "eran yakuza, te lo aseguro.",
+  "neutro: estoy seguro (Student Goofing Off)"
+ ],
+ "20920": [
+  "¡Basta, amigo!",
+  "¡Basta ya!",
+  "neutro: amigo (Paparazzo)"
+ ],
+ "21186": [
+  "Ay, anímate, jefe.",
+  "Ay, anímate.",
+  "neutro: jefe (Fed-up Boss)"
+ ],
+ "21779": [
+  "más pequeña. Estoy seguro.",
+  "más pequeña. No tengo duda.",
+  "neutro: Estoy seguro (Snow Festival Staffer)"
+ ],
+ "21803": [
+  "tienes que hacerlo tú mismo.",
+  "tienes que hacerlo tú.",
+  "neutro: tú mismo (Part-time Staffer)"
+ ],
+ "21941": [
+  "¡Me parece bien, jefe!",
+  "¡Me parece muy bien!",
+  "neutro: jefe (Exhausted Boss)"
+ ],
+ "21943": [
+  "falsas esperanzas, jefe!",
+  "falsas esperanzas!",
+  "neutro: jefe (Exhausted Boss)"
+ ],
+ "22051": [
+  "Estoy casi seguro de que lo que viste",
+  "Lo más seguro es que lo que viste",
+  "neutro: Estoy casi seguro (Somber Realist)"
+ ],
+ "22131": [
+  "No seas tonto.",
+  "No digas tonterías.",
+  "neutro: tonto (Student from Around Here)"
+ ],
+ "22306": [
+  "Estoy seguro de que T-Set",
+  "Seguro que T-Set",
+  "neutro: Estoy seguro (Trendy Student)"
+ ],
+ "22353": [
+  "¡No seas tonto!",
+  "¡No digas tonterías!",
+  "neutro: tonto (Hesitant Youth)"
+ ],
+ "25296": [
+  "¡Oh, hola, jefe! Hace rato que no te veo. ¿Qué pasa con la cinta? ¿Estás intentando ser una especie de político?",
+  "¡Oh, hola! Hace rato que no te veo. ¿Qué pasa con la cinta? ¿Ahora quieres meterte a la política?",
+  "neutro: jefe y político (Politician / Shachoko Manager)"
+ ],
+ "25835": [
+  "Estoy seguro de que lo conoces.",
+  "Seguro que lo conoces.",
+  "neutro: Estoy seguro (Tournament Staff)"
+ ],
+ "25970": [
+  "¡Por fin he sido vencido!",
+  "¡Por fin alguien me venció!",
+  "neutro: he sido vencido (Kongo)"
+ ],
+ "26956": [
+  "dale, amigo.",
+  "dale con todo.",
+  "neutro: amigo (quien juega)"
+ ],
+ "28275": [
+  "de verdad eres muy bonita.",
+  "de verdad eres un encanto.",
+  "neutro: bonita (Saki, Hanako Employee)"
+ ],
+ "29280": [
+  "que no estoy segura de que ese sea tu estilo.",
+  "que dudo que ese sea tu estilo.",
+  "neutro: estoy segura (Attendant)"
+ ],
+ "30711": [
+  "Eh, hola, amigo.",
+  "Eh, oye, tú.",
+  "neutro: amigo (Desperate Debtor)"
+ ],
+ "31553": [
+  "¿verdad, amigo?",
+  "¿verdad?",
+  "neutro: amigo (Loan Shark)"
+ ],
+ "31845": [
+  "¡No seas ridícula!",
+  "¡No digas ridiculeces!",
+  "neutro: ridícula (Staff)"
+ ],
+ "31864": [
+  "estoy un poco ocupada.",
+  "tengo cosas que hacer.",
+  "neutro: ocupada (Kurata)"
+ ],
+ "32197": [
+  "si estás atorado en un tiro",
+  "si te atoras en un tiro",
+  "neutro: atorado (quien juega)"
+ ],
+ "40726": [
+  "igual que cuando estás detenido.",
+  "igual que con el auto detenido.",
+  "neutro: detenido (Muranaka)"
+ ],
+ "40728": [
+  "Y cuando estás detenido, el taxímetro",
+  "Y con el auto detenido, el taxímetro",
+  "neutro: detenido (Muranaka)"
+ ],
+ "40919": [
+  "¡Menudo piloto de carreras estoy hecho!",
+  "¡Vaya piloto de carreras resulté ser!",
+  "neutro: estoy hecho (Nakamura); de paso fuera «menudo» (España)"
+ ],
+ "41582": [
+  "soy una gran fan de la música",
+  "soy muy fan de la música",
+  "neutro: una gran fan (Sato-san)"
+ ],
+ "41811": [
+  "estoy más estresada que nunca",
+  "tengo más estrés que nunca",
+  "neutro: estresada (Nagging Naoko)"
+ ],
+ "43392": [
+  "demostrar que estoy equivocado",
+  "demostrar que me equivoco",
+  "neutro: equivocado (Drunk)"
+ ],
+ "44019": [
+  "¡Oye, niño!",
+  "¡Oye, niña!",
+  "FEMENINO: es una niña (44018 en inglés: «Is that her dog?»; personaje «Brave Girl»)"
+ ],
+ "44671": [
+  "¿De verdad estás tan desesperada por dinero?",
+  "¿De verdad te urge tanto el dinero?",
+  "neutro: desesperada (Kazumi)"
+ ],
+ "46352": [
+  "Míralo tú mismo.",
+  "Compruébalo tú.",
+  "neutro: tú mismo (Disgruntled Driver)"
+ ],
+ "46354": [
+  "Soy alérgico a los yakuza",
+  "Me dan alergia los yakuza",
+  "neutro: alérgico (Apologetic Driver)"
+ ],
+ "46507": [
+  "Estoy listo cuando quieras.",
+  "Cuando quieras, empezamos.",
+  "neutro: listo (Hot Spring Visitor)"
+ ],
+ "48598": [
+  "Amigo, lo único que quiero",
+  "Mira, lo único que quiero",
+  "neutro: Amigo (Tanned Kubota Employee)"
+ ],
+ "49948": [
+  "me veo obligado a demostrar",
+  "no me queda más remedio que demostrar",
+  "neutro: obligado (Nobility Impersonator)"
+ ],
+ "50087": [
+  "Perdón por eso, jefe.",
+  "Perdón, perdón.",
+  "neutro: jefe (Futo Momo Manager)"
+ ],
+ "58877": [
+  "Estoy seguro de que no dije",
+  "Juraría que no dije",
+  "neutro: Estoy seguro (Masuda)"
+ ],
+ "58922": [
+  "Para ser honesto, pensé",
+  "La verdad, pensé",
+  "neutro: honesto (Masuda)"
+ ],
+ "58947": [
+  "Para ser honesto, no logré",
+  "A decir verdad, no logré",
+  "neutro: honesto (Masuda)"
+ ],
+ "58954": [
+  "Para ser honesto, esperaba",
+  "La verdad, esperaba",
+  "neutro: honesto (Masuda)"
+ ],
+ "59594": [
+  "Me quedé atrapado en el tráfico.",
+  "Me atrapó el tráfico.",
+  "neutro: atrapado (Director)"
+ ],
+ "59773": [
+  "estoy segura de que quienes",
+  "no me cabe duda de que quienes",
+  "neutro: segura (Director)"
+ ],
+ "59877": [
+  "Si te soy honesto, parecía",
+  "A decir verdad, parecía",
+  "neutro: honesto (MC)"
+ ],
+ "60290": [
+  "solo estaré sentada entre\nel público",
+  "solo me sentaré entre\nel público",
+  "neutro: sentada (Mitsuyo)"
+ ],
+ "60451": [
+  "estoy\nlesionada.",
+  "tengo\nuna lesión.",
+  "neutro: lesionada (Maki)"
+ ]
+}

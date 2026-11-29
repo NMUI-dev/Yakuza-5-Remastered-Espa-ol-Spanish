@@ -1,0 +1,28 @@
+{
+ "_que": "Nombres de quien habla (tabla de nombres de los .msg, filas «extra-nom» del textos.csv): id: [nombre actual, nombre nuevo, por qué]. Los «escena:» van en «Herramientas para traduccion/trabajo/nombres_por_escena.json» (solo esa conversación).",
+ "64884": [
+  "Comprador astuto",
+  "Compradora astuta",
+  "Savvy Shopper es MUJER (confirmado por el usuario 28-11, foto: mujer mayor con chaqueta azul claro); regla del usuario: el nombre según el sexo (comprador/compradora)"
+ ],
+ "65093": [
+  "Fecha",
+  "Date",
+  "Date es el apellido de Makoto Date (personaje), no «la fecha»: error de traducción (las 2 conversaciones son de él)"
+ ],
+ "escena:uid0169031b": [
+  "Bailarín",
+  "Bailarina",
+  "Dancer en la batalla de baile de Haruka = MUJER (usuario 28-11: «un hombre y 3 mujeres»); solo en esta conversación"
+ ],
+ "escena:uid01690348": [
+  "Bailarín",
+  "Bailarina",
+  "Dancer = MUJER en esta conversación (batalla de baile de Haruka)"
+ ],
+ "escena:uid0169034f": [
+  "Bailarín",
+  "Bailarina",
+  "Dancer = MUJER en esta conversación (batalla de baile de Haruka)"
+ ]
+}

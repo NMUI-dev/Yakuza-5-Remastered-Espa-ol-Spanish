@@ -4,7 +4,7 @@
 # Uso: bash herramientas/v110_armar.sh
 set -e
 Y=/c/Mods/yakuza5; H="$Y/entrega_v110/Herramientas para traduccion"
-ORI="C:/Mods/Entregas/Entregas Yakuza 5/Yakuza 5 - Traduccion al espanol v1.0.9/respaldo_original"
+ORI="C:/Mods/Entregas/Entregas Yakuza 5/Yakuza 5 - Traduccion al espanol v1.0.10/respaldo_original"
 [ -d "$Y/entrega_v110/respaldo_original" ] && { echo "ALTO: entrega_v110 está INSTALADA en Steam (tiene respaldo_original). Quítala antes (opción 2) o borrarías los originales."; exit 1; }
 rm -rf "$Y/entrega_v110"; cp -r "$Y/entrega_v109" "$Y/entrega_v110"
 rm -rf "$H/__pycache__" "$H/salida" "$Y/entrega_v110/respaldo_original"
